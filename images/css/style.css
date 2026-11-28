@@ -60,3 +60,51 @@ iframe {
   border: 0;
 }
 
+/* ---------- Lab 17: CSS Selectors ---------- */
+
+/* Class selector */
+.tagline {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #526579;
+}
+
+/* Reusable button class */
+.btn {
+  background-color: #1f5fa8;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Reusable project card class */
+.card {
+  background-color: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 8px;
+}
+
+/* ID selector */
+#projects {
+  padding: 20px;
+}
+
+/* Grouping selector */
+h1,
+h2,
+h3 {
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* Descendant selector */
+.card p {
+  color: #526579;
+}
+
+/* Child selector */
+.card > h3 {
+  color: #1f5fa8;
+}
