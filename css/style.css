@@ -262,3 +262,64 @@ tbody tr:nth-child(even) {
 main a[href$=".html"]::after {
   content: " →";
 }
+
+/* Header background pattern and gradient */
+header {
+  background-color: #1f5fa8;
+  background-image:
+    linear-gradient(rgba(31, 95, 168, 0.9), rgba(23, 74, 132, 0.9)),
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 10px,
+      rgba(255, 255, 255, 0.08) 10px,
+      rgba(255, 255, 255, 0.08) 20px
+    );
+}
+
+header h1,
+header p {
+  color: white;
+}
+header .btn:hover {
+  background-color: #e69500;
+}
+#contact {
+  background-image:
+    linear-gradient(rgba(244, 246, 249, 0.9), rgba(244, 246, 249, 0.9)),
+    url("../images/connect-banner.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+aside {
+  background-image: radial-gradient(circle, #ffffff, #e8eef6);
+}
+
+footer {
+  background-color: #22313f;
+  color: white;
+  text-align: center;
+}
+dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+.card img {
+  opacity: 0.85;
+  transition: opacity 0.3s ease;
+}
+
+.card img:hover {
+  opacity: 1;
+}
+.btn {
+  background-image: linear-gradient(to right, #1f5fa8, #5a9bd5);
+}
+header .btn {
+  background-image: none;
+}
+header .btn {
+  background-color: #f5a623;
+  color: #22313f;
+}
