@@ -1,8 +1,21 @@
-/* ---------- Lab 19: Box Model and Display ---------- */
+/* =========================================
+   Ashenafi Gebremedhin - Portfolio
+   Chapter 3 Part I: CSS Styling
+   ========================================= */
+
+/* ---------- Color Palette ----------
+   Primary:   #1f5fa8
+   Dark:      #22313f
+   Accent:    hsl(37, 91%, 55%)
+   Light:     #f4f6f9
+-------------------------------------- */
+
+/* ---------- Reset ---------- */
 
 * {
   box-sizing: border-box;
 }
+
 html {
   font-size: 16px;
 }
@@ -15,56 +28,94 @@ body {
   font-size: 1rem;
   line-height: 1.6;
 }
+
+/* ---------- Layout ---------- */
+
 main {
-  width: 90%;
-  max-width: 1100px;
+  max-width: 900px;
   margin: 0 auto;
+  padding: 0 1rem;
 }
-header,
+
+header {
+  text-align: center;
+  padding: 2rem 1rem;
+  background-image:
+    url("../images/pattern.png"), linear-gradient(135deg, #1f5fa8, #0b2d55);
+  color: white;
+}
+
 footer {
-  padding: 20px;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  margin-top: 3rem;
+  background-color: #22313f;
+  color: rgba(255, 255, 255, 0.8);
 }
+
 #logo,
 header img {
   display: block;
-  margin: 10px auto;
-}
-nav a {
-  display: inline-block;
-  padding: 8px 12px;
-  margin: 5px;
-}
-label {
-  display: inline-block;
-  margin: 5px 0;
-}
-section,
-aside,
-.card,
-form {
-  margin-bottom: 20px;
-  padding: 20px;
-}
-img,
-video,
-iframe {
-  max-width: 100%;
-}
-table {
-  width: 100%;
-  border-collapse: collapse;
+  margin: 0 auto 1rem;
 }
 
-th,
-td {
-  padding: 10px;
-  text-align: left;
-  border: 1px solid #ccd5df;
+header img {
+  border: 4px solid white;
+  border-radius: 50%;
 }
-ul ul {
-  list-style-type: square;
+
+nav a {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  margin: 0.25rem;
+  border: 2px solid #1f5fa8;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.9rem;
 }
+
+label[for^="lvl"] {
+  display: inline-block;
+  width: 7rem;
+}
+
+section,
+aside {
+  margin: 2rem 0;
+  padding: 1.5rem;
+}
+
+aside {
+  border-left: 6px solid hsl(37, 91%, 55%);
+  background-image: radial-gradient(circle at top left, #fff3dc, white 70%);
+}
+
+.card img,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+iframe {
+  display: block;
+  max-width: 100%;
+}
+
+fieldset {
+  margin: 0 0 1rem;
+  padding: 1rem;
+  border: 2px solid #d5dde8;
+}
+
 /* ---------- Headings ---------- */
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  font-weight: 600;
+}
 
 h1 {
   color: #1f5fa8;
@@ -79,7 +130,6 @@ h2 {
   font-size: 1.8rem;
   text-transform: uppercase;
   letter-spacing: 2px;
-  font-weight: 600;
 }
 
 h3 {
@@ -108,62 +158,56 @@ pre {
   font-family: "Courier New", monospace;
 }
 
-/* ---------- Embedded content ---------- */
+/* ---------- Components ---------- */
 
-iframe {
-  border: 0;
-}
-
-/* ---------- Lab 17: CSS Selectors ---------- */
-
-/* Class selector */
 .tagline {
   text-align: center;
   font-size: 1.2rem;
-  color: #526579;
+  color: #5a6b7d;
+  letter-spacing: 1px;
 }
 
-/* Reusable button class */
 .btn {
   background-color: #1f5fa8;
+  background-image: linear-gradient(to right, #1f5fa8, #0b2d55);
   color: white;
-  padding: 10px 20px;
+  font-family: inherit;
+  font-size: 1rem;
   border: none;
-  border-radius: 6px;
   cursor: pointer;
+  padding: 0.6rem 1.2rem;
+  margin: 0.5rem 0.25rem 0 0;
 }
 
-/* Reusable project card class */
 .card {
   background-color: white;
-  padding: 20px;
-  margin: 15px 0;
-  border-radius: 8px;
+  padding: 1rem 1.5rem;
+  margin: 1rem 0;
+  border: 1px solid #d5dde8;
 }
 
-/* ID selector */
-#projects {
-  padding: 20px;
+#contact {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
+    url("../images/contact-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
 }
 
-/* Grouping selector */
-h1,
-h2,
-h3 {
-  font-family: "Poppins", Arial, sans-serif;
+/* ---------- Combinators ---------- */
+
+.card > p {
+  color: #5a6b7d;
 }
 
-/* Descendant selector */
-.card p {
-  color: #526579;
+h2 + p {
+  font-size: 1.1rem;
 }
 
-/* Child selector */
-.card > h3 {
-  color: #1f5fa8;
+legend ~ label {
+  font-weight: 600;
 }
-
-/* ---------- Lab 18: Attribute selectors ---------- */
 
 /* ---------- Forms ---------- */
 
@@ -176,6 +220,7 @@ textarea {
   border: 2px solid #1f5fa8;
   font-family: inherit;
   font-size: 1rem;
+  padding: 0.4rem;
 }
 
 abbr[title] {
@@ -186,6 +231,39 @@ abbr[title] {
 [class*="btn"] {
   text-transform: uppercase;
   letter-spacing: 1px;
+}
+
+/* ---------- Tables ---------- */
+
+table {
+  border-collapse: collapse;
+  margin: 1rem 0;
+  background-color: white;
+}
+
+th,
+td {
+  border: 1px solid #c5d0de;
+  padding: 0.5rem 0.75rem;
+}
+
+caption {
+  font-weight: 600;
+  padding: 0.5rem;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #eef2f7;
+}
+
+/* ---------- Lists ---------- */
+
+ul ul {
+  list-style-type: square;
+}
+
+ol li:first-child {
+  font-weight: 600;
 }
 
 /* ---------- Link icons ---------- */
@@ -205,6 +283,11 @@ a[href^="tel"]::before {
 a[download]::before {
   content: "⬇ ";
 }
+
+main a[href$=".html"]::after {
+  content: " →";
+}
+
 /* ---------- Heading decoration ---------- */
 
 h2::before {
@@ -215,7 +298,8 @@ h2::before {
 h2 + p::first-line {
   font-weight: 600;
 }
-/* ---------- Link states ---------- */
+
+/* ---------- Link states: LVHA order ---------- */
 
 a:link {
   color: #1f5fa8;
@@ -233,7 +317,8 @@ a:hover {
 a:active {
   color: #b03a2e;
 }
-/* ---------- Button hover effects ---------- */
+
+/* ---------- Hover effects ---------- */
 
 .btn:hover {
   background-color: #174a84;
@@ -243,83 +328,53 @@ a:active {
   background-color: #445566;
 }
 
-/* ---------- Position-based selectors ---------- */
-
-ol li:first-child {
-  font-weight: 600;
-}
-
-tbody tr:nth-child(even) {
-  background-color: #eef2f7;
-}
-/* ---------- Project card hover ---------- */
-
 .card:hover {
   background-color: #f0f5fb;
 }
-/* ---------- Internal HTML page links ---------- */
 
-main a[href$=".html"]::after {
-  content: " →";
-}
-
-/* Header background pattern and gradient */
-header {
-  background-color: #1f5fa8;
-  background-image:
-    linear-gradient(rgba(31, 95, 168, 0.9), rgba(23, 74, 132, 0.9)),
-    repeating-linear-gradient(
-      45deg,
-      transparent,
-      transparent 10px,
-      rgba(255, 255, 255, 0.08) 10px,
-      rgba(255, 255, 255, 0.08) 20px
-    );
-}
-
-header h1,
-header p {
-  color: white;
-}
-header .btn:hover {
-  background-color: #e69500;
-}
-#contact {
-  background-image:
-    linear-gradient(rgba(244, 246, 249, 0.9), rgba(244, 246, 249, 0.9)),
-    url("../images/connect-banner.png");
-
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-aside {
-  background-image: radial-gradient(circle, #ffffff, #e8eef6);
-}
-
-footer {
-  background-color: #22313f;
-  color: white;
-  text-align: center;
-}
-dialog::backdrop {
-  background-color: rgba(0, 0, 0, 0.6);
-}
 .card img {
   opacity: 0.85;
-  transition: opacity 0.3s ease;
 }
 
-.card img:hover {
+.card:hover img {
   opacity: 1;
 }
-.btn {
-  background-image: linear-gradient(to right, #1f5fa8, #5a9bd5);
+
+/* ---------- Header overrides ---------- */
+
+header h1 {
+  color: white;
 }
+
+header .tagline {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+header nav a:link,
+header nav a:visited {
+  color: white;
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+header nav a:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
 header .btn {
+  background-color: hsl(37, 91%, 55%);
   background-image: none;
-}
-header .btn {
-  background-color: #f5a623;
   color: #22313f;
+}
+
+/* ---------- Dialog ---------- */
+
+dialog::backdrop {
+  background-color: rgba(11, 45, 85, 0.6);
+}
+
+/* ---------- Secondary button (keep LAST) ---------- */
+
+.btn-secondary {
+  background-color: #5a6b7d;
+  background-image: none;
 }
