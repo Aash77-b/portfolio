@@ -1,15 +1,69 @@
+/* ---------- Lab 19: Box Model and Display ---------- */
+
+* {
+  box-sizing: border-box;
+}
 html {
   font-size: 16px;
 }
 
 body {
+  margin: 0;
   background-color: #f4f6f9;
   color: #22313f;
   font-family: "Poppins", Arial, sans-serif;
   font-size: 1rem;
   line-height: 1.6;
 }
+main {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+header,
+footer {
+  padding: 20px;
+}
+#logo,
+header img {
+  display: block;
+  margin: 10px auto;
+}
+nav a {
+  display: inline-block;
+  padding: 8px 12px;
+  margin: 5px;
+}
+label {
+  display: inline-block;
+  margin: 5px 0;
+}
+section,
+aside,
+.card,
+form {
+  margin-bottom: 20px;
+  padding: 20px;
+}
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
 
+th,
+td {
+  padding: 10px;
+  text-align: left;
+  border: 1px solid #ccd5df;
+}
+ul ul {
+  list-style-type: square;
+}
 /* ---------- Headings ---------- */
 
 h1 {
