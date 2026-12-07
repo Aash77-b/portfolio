@@ -116,7 +116,7 @@
         </p>
         <h3>Hear my introduction</h3>
 
-        <audio controls>
+        <audio class="audio-float" controls>
           <source src="media/intro.mp3" type="audio/mpeg" />
           Your browser does not support the audio element.
         </audio>
@@ -312,7 +312,8 @@
             message. Later, I wrote this loop:
           </p>
 
-          <pre><code>for (int i = 0; i &lt; 10; i++) {
+          <pre><code>// This loop prints a greeting ten times, once for each value of i.this is not an infinite loop it stops when it runs 10 times.
+for (int i = 0; i &lt; 10; i++) {
     cout &lt;&lt; "Hello world" &lt;&lt; endl;
 }</code></pre>
         </article>
