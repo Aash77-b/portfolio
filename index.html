@@ -657,7 +657,7 @@ for (int i = 0; i &lt; 10; i++) {
         chartCtx.fillRect(x, y, 35, barHeight);
 
         // Draw skill name
-        chartCtx.fillStyle = "black";
+        chartCtx.fillStyle = getComputedStyle(document.body).color;
         chartCtx.font = "12px Arial";
         chartCtx.textAlign = "center";
         chartCtx.fillText(skill.name, x + 17, 145);
