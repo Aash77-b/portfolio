@@ -25,7 +25,6 @@
       <canvas id="logo" width="120" height="120">
         Ashenafi Gebremedhin logo
       </canvas>
-      <h1>Ashenafi Gebremedhin</h1>
       <img
         src="images/profile.jpg"
         alt="Portrait of Ashenafi Gebremedhin smiling"
@@ -33,40 +32,43 @@
         width="200"
         height="200"
       />
-      <p class="tagline">
-        Software Engineering student and aspiring web developer.
-      </p>
-      <button
-        class="btn"
-        type="button"
-        onclick="document.getElementById('hireDialog').showModal()"
-      >
-        Hire me
-      </button>
-
-      <dialog id="hireDialog">
-        <h2>Available for internships</h2>
-
-        <p>
-          I am available for internships and freelance web projects from June
-          2027.
+      <div class="hero-text">
+        <h1>Ashenafi Gebremedhin</h1>
+        <p class="tagline">
+          Software Engineering student and aspiring web developer.
         </p>
-
-        <p>
-          <a href="#contact">Send me a message</a>
-          or
-          <a href="files/cv.pdf" download>
-            download my <abbr title="Curriculum Vitae">CV</abbr>
-          </a>
-        </p>
-
         <button
+          class="btn"
           type="button"
-          onclick="document.getElementById('hireDialog').close()"
+          onclick="document.getElementById('hireDialog').showModal()"
         >
-          Close
+          Hire me
         </button>
-      </dialog>
+
+        <dialog id="hireDialog">
+          <h2>Available for internships</h2>
+
+          <p>
+            I am available for internships and freelance web projects from June
+            2027.
+          </p>
+
+          <p>
+            <a href="#contact">Send me a message</a>
+            or
+            <a href="files/cv.pdf" download>
+              download my <abbr title="Curriculum Vitae">CV</abbr>
+            </a>
+          </p>
+
+          <button
+            type="button"
+            onclick="document.getElementById('hireDialog').close()"
+          >
+            Close
+          </button>
+        </dialog>
+      </div>
     </header>
     <nav>
       <a href="#about">About</a>
@@ -278,7 +280,7 @@
           </p>
         </article>
         <article class="card">
-          <h3>CFO PULSE AI <span class="badge">New</span></h3>
+          <h3>CFO PULSE AI</h3>
           <img
             src="images/project-cfo-pulse-ai.png"
             alt="Screenshot of CFO PULSE AI"
@@ -404,30 +406,32 @@ for (int i = 0; i &lt; 10; i++) {
       <section id="contact">
         <h2>Contact</h2>
         <p>Address:<br />Addis Ababa,<br />Ethiopia</p>
-        <p>Email: <a href="mailto:aash7t@gmail.com">aash7t@gmail.com</a></p>
-        <p>
-          Phone:
-          <a href="tel:+251996175040">+251&nbsp;996&nbsp;175&nbsp;040</a>
-        </p>
-        <p>
-          LinkedIn:
-          <a
-            href="https://www.linkedin.com/in/ashenafi-gebremedhin-987179338?utm_source=share_via&utm_content=profile&utm_medium=member_android"
-            target="_blank"
-            rel="noopener noreferrer"
-            >linkedin.com/in/ashenafi-gebremedhin-987179338?utm_source=share_via&utm_content=profile&utm_medium=member_android</a
-          >
-        </p>
-        <p>
-          GitHub:
-          <a
-            href="https://github.com/Aash77-b"
-            target="_blank"
-            rel="noopener noreferrer"
-            >github.com/Aash77-b
-          </a>
-        </p>
-        <a href="files/cv.pdf" download>Download my CV (PDF)</a>
+        <div class="contact-links">
+          <p>Email: <a href="mailto:aash7t@gmail.com">aash7t@gmail.com</a></p>
+          <p>
+            Phone:
+            <a href="tel:+251996175040">+251&nbsp;996&nbsp;175&nbsp;040</a>
+          </p>
+          <p>
+            LinkedIn:
+            <a
+              href="https://www.linkedin.com/in/ashenafi-gebremedhin-987179338?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+              target="_blank"
+              rel="noopener noreferrer"
+              >linkedin.com/in/ashenafi-gebremedhin-987179338?utm_source=share_via&utm_content=profile&utm_medium=member_android</a
+            >
+          </p>
+          <p>
+            GitHub:
+            <a
+              href="https://github.com/Aash77-b"
+              target="_blank"
+              rel="noopener noreferrer"
+              >github.com/Aash77-b
+            </a>
+          </p>
+          <p><a href="files/cv.pdf" download>Download my CV (PDF)</a></p>
+        </div>
         <h3>Connect with me</h3>
         <img
           src="images/connect-banner.png"
