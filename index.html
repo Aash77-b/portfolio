@@ -554,7 +554,7 @@ for (int i = 0; i &lt; 10; i++) {
             <input type="file" id="brief" name="brief" />
             <br /><br />
             <label for="colour">Preferred website colour:</label>
-            <input type="color" id="colour" name="colour" value="#1f5fa8" />
+            <input type="color" id="colour" name="colour" value="#0f766e" />
             <br /><br />
             <label for="rating"
               >How much do you like my portfolio? (1–10)</label
@@ -615,8 +615,8 @@ for (int i = 0; i &lt; 10; i++) {
       const canvas = document.getElementById("logo");
       const ctx = canvas.getContext("2d");
 
-      // 1. Draw the blue square background
-      ctx.fillStyle = "#1f5fa8";
+      // 1. Draw the square background
+      ctx.fillStyle = "#0f766e";
       ctx.fillRect(0, 0, 120, 120);
 
       // 2. Draw the white circle
@@ -626,7 +626,7 @@ for (int i = 0; i &lt; 10; i++) {
       ctx.fill();
 
       // 3. Draw your initials
-      ctx.fillStyle = "#1f5fa8";
+      ctx.fillStyle = "#0f766e";
       ctx.font = "bold 36px Arial";
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
@@ -645,7 +645,7 @@ for (int i = 0; i &lt; 10; i++) {
       ];
 
       // Draw the bars
-      chartCtx.fillStyle = "#1f5fa8";
+      chartCtx.fillStyle = "#0f766e";
 
       skills.forEach((skill, index) => {
         const barHeight = skill.value * 1.2;
@@ -661,7 +661,7 @@ for (int i = 0; i &lt; 10; i++) {
         chartCtx.fillText(skill.name, x + 17, 145);
 
         // Restore bar color for the next skill
-        chartCtx.fillStyle = "#1f5fa8";
+        chartCtx.fillStyle = "#0f766e";
       });
     </script>
     <a href="#top" class="back-to-top">↑ Top</a>
